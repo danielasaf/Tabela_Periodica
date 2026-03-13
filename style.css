@@ -20,5 +20,10 @@
     .halo{background-color: cornflowerblue;}
     .lanta{background-color: rgba(160, 177, 206, 0.92);}
     .acti{background-color: rgb(230, 176, 203);}
-    .di{width: 2.5%;
-    height: 4vh;}
+   
+    .di{border: solid; width: 60%;
+    height: 60%;margin-left: 40%;}
+
+    .elemento:hover{
+      scale: 1.2;
+    }
